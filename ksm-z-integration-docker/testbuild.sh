@@ -1,7 +1,7 @@
 
 
 
-ksm init default "US:45LwnEVRdwHfolqCLrYSEUbHvRUNBq9SArfQ4zdxpHI" > ksmconfig.b64
+ksm init default "${KSM_TOKEN:?set KSM_TOKEN to a one-time access token}" > ksmconfig.b64
 
 
 docker build -t d1 .
